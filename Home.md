@@ -1,4 +1,4 @@
-# ERA_Wiki
+# ERA Wiki
 Documentation for all things ERA.
 
 Our Getting started info [can be found here.](/getting_started/Getting-Started.md)
