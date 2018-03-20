@@ -1,0 +1,1 @@
+minig on nvidia
