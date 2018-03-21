@@ -1,4 +1,4 @@
-## ERA Wiki
+# Welcome to the Official ERA Wiki
 
 Please check the sidebar for an expanded list of tutorials and information.
 
