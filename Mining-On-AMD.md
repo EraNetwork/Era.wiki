@@ -18,7 +18,7 @@ Mining ERA is fun, rewarding, and easy. This guide will help you get started min
 
 `setx GPU_MAX_ALLOC_PERCENT 100`
 
-`sgminer.exe –no-submit-stale –kernel hmq1725 -o <Pool_Web_Address> -u YOUR_ERA _WALLET_ADDRESS -p c=ERA -I 18`
+`sgminer.exe –no-submit-stale --kernel hmq1725 -o <Pool_Web_Address> -u YOUR_ERA _WALLET_ADDRESS -p c=ERA -I 18`
 
 ![](https://github.com/csd113/ERA_Wiki/blob/master/Images/mining/sgminer-bat-file.png)
 
