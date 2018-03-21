@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 **__Did this guide help you out? Throw a couple ERA my way:__** EroWkpqM3vZCxFXh2pjJB1PR79Lqqj6wfy
 
 ## Basics
