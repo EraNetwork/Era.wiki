@@ -4,7 +4,7 @@ Mining ERA is fun, rewarding, and easy. This guide will help you get started min
 
 ## Mining on Windows
 
-1. Download SGminer with HMQ1725 algo support [from here](http://cryptomining-blog.com/tag/sgminer-hmq1725/)
+1. Download SGminer with HMQ1725 algo support by [clicking here](http://cryptomining-blog.com/tag/sgminer-hmq1725/)
 2. Extract the files to a folder on your desktop.
 ![](https://github.com/csd113/ERA_Wiki/blob/master/Images/mining/sgminer-folder.png)
 3. Choose one .bat file, right click it and hit edit.
