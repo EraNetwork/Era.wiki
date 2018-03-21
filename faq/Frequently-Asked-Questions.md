@@ -30,10 +30,10 @@
 	- A: From within the wallet you can verify if your wallet is staking by checking the small icon on the bottom left of the wallet as seen below.
 
 **Staking:**
-![Pickaxe means its staking](/Images/staking.png)
+![](https://github.com/csd113/ERA_Wiki/blob/master/Images/staking.png)
 
 **Not Staking:**
-![X means its not staking](/Images/not-staking.png)
+![](https://github.com/csd113/ERA_Wiki/blob/master/Images/not-staking.png)
 	
 - **Q: What is the Staking reward?**
 
