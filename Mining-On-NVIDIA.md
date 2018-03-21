@@ -32,5 +32,5 @@ Here is a list of the currently active ERA pools you can mine to, when selecting
 
 *Note:* The order in which these pools are listed does not represent any form of recommendation as to which is best, while essentially all pools will provide equal payouts it is important you do your own research into which pool you choose to mine on.
 
-
-Did this guide help you out? Throw a couple ERA my way: EroWkpqM3vZCxFXh2pjJB1PR79Lqqj6wfy
+## Donations
+**__Did this guide help you out? Throw a couple ERA my way:__** EroWkpqM3vZCxFXh2pjJB1PR79Lqqj6wfy
