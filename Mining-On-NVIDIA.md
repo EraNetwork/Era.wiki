@@ -22,5 +22,9 @@ Mining ERA is fun, rewarding, and easy. This guide will help you get started min
 
 - [x] Don't mine on a mac.
 
+## List of mining pools.
+
+[Click here for our most up-to date mining pools list](https://github.com/EraNetwork/Era/wiki/List-of-Mining-Pools)
+
 ## Donations
 **__Did this guide help you out? Throw a couple ERA my way:__** EroWkpqM3vZCxFXh2pjJB1PR79Lqqj6wfy
