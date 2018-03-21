@@ -26,7 +26,7 @@ Mining ERA is fun, rewarding, and easy. This guide will help you get started min
 
 ## Mining on mac
 
-- [ ] to be completed
+- [x] Don't mine on a mac
 
 ## List Of Pools
 Here is a list of the currently active ERA pools you can mine to, when selecting a pool, replace the <Pool_Web_Address> from your .bat file with one of the pool addresses listed below.
