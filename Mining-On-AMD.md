@@ -1,5 +1,7 @@
 # Mining with AMD cards
 
+*Warning:* The AMD mining software for this algorithm is stubborn and has been giving users issues getting shares accepted.
+
 Mining ERA is fun, rewarding, and easy. This guide will help you get started mining on AMD cards.
 
 ## Mining on Windows
