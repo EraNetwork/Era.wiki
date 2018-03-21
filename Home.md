@@ -1,12 +1,10 @@
-# ERA Wiki
-Documentation for all things ERA.
+## ERA Wiki
 
-Our Getting started info [can be found here.](/getting_started/Getting-Started.md)
+Please check the sidebar for an expanded list of tutorials and information.
 
-Frequently asked questions and answers [can be found here.](/faq/Frequently-Asked-Questions.md)
+## Come chat with us!
+Wanna chat with the ERA team live? Head on over to our official discord by [clicking this link.](https://discord.gg/bCt6HFj)
 
-## About
-This repository is the official home for all ERA documentation. Because of the distributed, open, community-driven nature of our development teams, we believe the easiest approach to managing our documentation is to organize all of it in this central repository.
+### Questions or concerns?
 
-### Contributing
-Changes, edits, and other contributions to ERA's documentation can be submitted as a Github Pull Request to this repository, or as a Github Issue on this repo's Issues page.
+See a piece of incorrect information on the wiki?  Throw up a support ticket or tag @Csd113 in the official ERA discord to get it fixed.
