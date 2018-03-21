@@ -80,7 +80,7 @@
 	
 - **Q: I've been mining, but the balance in my wallet hasn't gone up?**
 
-	- A: To save money on fees, the pools send payouts in chunks. Check your pool website for your pending balance.
+	- A: To save you money on fees, the pools send payouts in chunks. Check your pool website for your pending balance.
 	
 ## Miscellaneous
 
