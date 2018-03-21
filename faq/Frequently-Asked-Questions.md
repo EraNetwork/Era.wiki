@@ -90,7 +90,11 @@
 	
 - **Q: Where can I see my transactions?**
 
-	- A: You can check your transactions on the wallet explorer or the web explorer.
+	- A: You can check your transactions on the web explorer.
+
+- **Q: I have a question which wasn't answered here, what should I do?**
+
+    - A: Head on over to our official discord by [clicking this link.](https://discord.gg/bCt6HFj)
 
 ## Donations
 **__Did this guide help you out? Throw a couple ERA my way:__** EroWkpqM3vZCxFXh2pjJB1PR79Lqqj6wfy
