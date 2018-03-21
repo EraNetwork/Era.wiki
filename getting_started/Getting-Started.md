@@ -1,3 +1,7 @@
+#Beginners guide to installing the ERA wallet
+
+**__I write these guides while also going to university, if they helped you out throw some era my way so i can buy a coffee to keep it going:__** EroWkpqM3vZCxFXh2pjJB1PR79Lqqj6wfy
+
 ## Downloading the wallet
 
 The most recent ERA wallet release can be [found here.](https://github.com/EraNetwork/Era/releases)
