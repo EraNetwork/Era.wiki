@@ -13,3 +13,10 @@
     - [Staking](https://github.com/EraNetwork/Era/wiki/Frequently-Asked-Questions#staking)
     - [Mining](https://github.com/EraNetwork/Era/wiki/Frequently-Asked-Questions#mining)
     - [Miscellaneous](https://github.com/EraNetwork/Era/wiki/Frequently-Asked-Questions#miscellaneous)
+
+- **Mining Tutorials**
+    - [Mining On AMD](https://github.com/EraNetwork/Era/wiki/Mining-On-AMD)
+        - [Mining with SGminer](https://github.com/EraNetwork/Era/wiki/Mining-On-AMD#mining-on-windows)
+    - [Mining On NVIDIA](https://github.com/EraNetwork/Era/wiki/Mining-On-NVIDIA)
+        - [Mining with CCminer](https://github.com/EraNetwork/Era/wiki/Mining-On-NVIDIA#mining-on-windows)
+    - [Current list of mining pools](https://github.com/EraNetwork/Era/wiki/List-of-Mining-Pools)
