@@ -58,7 +58,7 @@
 
 	- A: The block reward is 10 ERA
 	
-- **Q: The PoW reward is the same as the staking reward, why bother mine?**
+- **Q: The PoW reward is the same as the staking reward, why bother to mine?**
 
 	- A: Honestly, what else are you going to do with that 1000$ GPU. Or maybe you just hate the environment?
 
