@@ -84,7 +84,7 @@
 
 	- A: To save money on fees, the pools send payouts in chunks. Check your pool website for your pending balance.
 	
-## miscellaneous
+## Miscellaneous
 
 - **Q: Is it safe to store coins on an exchange?**
 
