@@ -98,7 +98,7 @@
 
 - **Q: When i download your wallet, windows defender quarantined it as a virus, whats going on?**
 
-    - A: For some users, windows has flagged ERA.exe as a Trojan.  This is a false positive report form Microsoft. We are working currently to figure out why this is occurring for a small subset of users, if you'd like to see a 3rd party virus scan of the wallet file [click this link.](https://www.virustotal.com/#/file/fa9b2321191bf65b7e5438131cf21168e86b5186ef55149c0c868dca0a7dff86/detection)
+    - A: For some users, windows has flagged ERA.exe as a Trojan.  This is a false positive report from Windows Defender. We are working currently to figure out why this is occurring for a small subset of users, if you'd like to see a 3rd party virus scan of the wallet file [click this link.](https://www.virustotal.com/#/file/fa9b2321191bf65b7e5438131cf21168e86b5186ef55149c0c868dca0a7dff86/detection)
 
 ## Donations
 **__Did this guide help you out? Throw a couple ERA my way:__** EroWkpqM3vZCxFXh2pjJB1PR79Lqqj6wfy
