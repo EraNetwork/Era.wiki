@@ -37,7 +37,7 @@
 	
 - **Q: What is the benefits of staking over proof of work?**
 
-	- A: Staking systems are *far* more energy efficient than proof of work, you could run a staking wallet on a raspberry pi.
+	- A: Staking systems are **_far_** more energy efficient than proof of work, you could run a staking wallet on a raspberry pi.
 	
 - **Q: Is there a minimum amount of coins to stake?**
 
