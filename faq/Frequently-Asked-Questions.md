@@ -1,5 +1,3 @@
-**__Did this guide help you out? Throw a couple ERA my way:__** EroWkpqM3vZCxFXh2pjJB1PR79Lqqj6wfy
-
 ## Basics
 - **Q: What is the max supply cap for ERA?**
 
@@ -93,3 +91,6 @@
 - **Q: Where can I see my transactions?**
 
 	- A: You can check your transactions on the wallet explorer or the web explorer.
+
+## Donations
+**__Did this guide help you out? Throw a couple ERA my way:__** EroWkpqM3vZCxFXh2pjJB1PR79Lqqj6wfy
