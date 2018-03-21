@@ -35,7 +35,7 @@ Run the `ERA` binary extracted from the Mac zip.
 
 ## Creating a Wallet
 
-Upon first launch of the wallet program, a private key and wallet.dat file containing said private key will be generated, there is not work needed on the users part.
+Upon first launch of the wallet program, a private key and wallet.dat file containing said private key will be generated, there is no manual work needed on the users part.
 
 - [ ] Web wallet
 - [ ] Paper wallet
