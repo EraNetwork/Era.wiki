@@ -49,7 +49,7 @@
 	
 - **Q: Why are my PoS rewards showing “Generated but not accepted”?**
 
-	- A: The stake process acts like a lottery, what this occasionally results in is the wallet software attempting to validate the next block at the same time as another person, in one of these cases only one will be successful at validating the block; the wallet not chosen will display a "generated but not accepted" message, simply continue to stake and eventually your wallet will validate a future block.
+	- A: The stake process acts like a lottery, what this occasionally results in is the wallet software attempting to validate the next block at the same time as another person, but only one wallet will be successful at validating the block; the wallet not chosen will display a "generated but not accepted" message, simply continue to stake and eventually your wallet will validate a future block.
 	
 	
 ## Mining
