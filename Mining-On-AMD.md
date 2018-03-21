@@ -6,7 +6,7 @@ Mining ERA is fun, rewarding, and easy. This guide will help you get started min
 
 1. Download SGminer with HMQ1725 algo support [from here](http://cryptomining-blog.com/tag/sgminer-hmq1725/)
 2. Extract the files to a folder on your desktop.
-![](/Images/mining/sgminer-folder.png)
+![](https://github.com/csd113/ERA_Wiki/blob/master/Images/mining/sgminer-folder.png)
 3. Choose one .bat file, right click it and hit edit.
 4. Within one of the .bat files you can delete everything there and replace with the code provided below.
 
@@ -20,13 +20,13 @@ Mining ERA is fun, rewarding, and easy. This guide will help you get started min
 
 `sgminer.exe –no-submit-stale –kernel hmq1725 -o <Pool_Web_Address> -u YOUR_ERA _WALLET_ADDRESS -p c=ERA -I 18`
 
-![](/Images/mining/sgminer-bat-file.png)
+![](https://github.com/csd113/ERA_Wiki/blob/master/Images/mining/sgminer-bat-file.png)
 
 5. Save and exit, and run the .bat file.
 
 ## Mining on mac
 
-- [x] Don't mine on a mac
+- [x] Don't mine on a mac.
 
 ## List Of Pools
 Here is a list of the currently active ERA pools you can mine to, when selecting a pool, replace the <Pool_Web_Address> from your .bat file with one of the pool addresses listed below.
