@@ -1,8 +1,1 @@
 - [ ] top secret project
-- [ ] super top secret project
-- [ ] meetings with the aliens that frequent my animal shelter
-- [x] era as sole currency for sewer people
-- [ ] create first truly physical digital coin (yes you can hold it in your hand)
-    - warning our last tests had 3 participants stuck in between reality and the digital realm.
-- [ ] begin on reverse rebrand *back* into Blakestar
-- [ ] contact other crypto teams for partnership
